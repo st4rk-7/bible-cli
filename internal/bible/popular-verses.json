@@ -1,0 +1,22 @@
+[
+  {
+    "book": "John",
+    "chapter": 3,
+    "verse": 16
+  },
+  {
+    "book": "Proverbs",
+    "chapter": 3,
+    "verse": 5
+  },
+  {
+    "book": "Philippians",
+    "chapter": 4,
+    "verse": 13
+  },
+  {
+    "book": "Jeremiah",
+    "chapter": 29,
+    "verse": 11
+  }
+]
